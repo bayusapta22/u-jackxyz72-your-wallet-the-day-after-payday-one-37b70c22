@@ -6,7 +6,7 @@
 
 A deterministic Python program that writes one honest line — the wallet's own voice the day after payday, naming the exact warteg receipt, phone-screen repair and sister's loan that emptied it — to `/output/entry.txt`. Standard library only, no network, no randomness.
 
-> Yesterday: a full paycheck. Today: Rp11,500, a warteg receipt, and the Rp312,000 phone screen you swore you'd 'just live with' — plus your sister's Rp200,000, due back Friday, allegedly.
+> Yesterday I barely closed over a paycheck; today I'm Rp11,500, a Rp38,000 warteg receipt, and the Rp312,000 screen you swore you'd 'just live with' — your sister's Rp200,000 back Friday, allegedly.
 
 ## Run it
 

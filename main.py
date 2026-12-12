@@ -5,18 +5,18 @@ Writes one line, in the wallet's own voice the day after payday, to
 /output/entry.txt. Deterministic, Python standard library only, no
 network calls and no randomness.
 
-The joke is in the itemised damage: the wallet is not vaguely broke, it
-can name the exact warteg receipt, the cracked phone screen that was
-supposed to be lived with, and the sister's money that is coming back
-on Friday, allegedly.
+The joke is in the itemised damage, told by the wallet itself: it
+barely closed over yesterday's paycheck, and today it can name the
+exact Rp38,000 warteg receipt, the phone screen that was supposed to
+be lived with, and the sister's money coming back Friday, allegedly.
 """
 
 import os
 
 LINE = (
-    "Yesterday: a full paycheck. Today: Rp11,500, a warteg receipt, and "
-    "the Rp312,000 phone screen you swore you'd 'just live with' — plus "
-    "your sister's Rp200,000, due back Friday, allegedly."
+    "Yesterday I barely closed over a paycheck; today I'm Rp11,500, a "
+    "Rp38,000 warteg receipt, and the Rp312,000 screen you swore you'd "
+    "'just live with' — your sister's Rp200,000 back Friday, allegedly."
 )
 
 
